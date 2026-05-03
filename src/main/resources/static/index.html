@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>YT → Spotify Sync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>▶ YouTube ⇄ Spotify Sync</header>
+    <input id="playlistInput" placeholder="Playlist linki yapıştır...">
+    <button id="loadBtn">Playlisti Getir</button>
+    <ul id="songList"></ul>
+    <div class="container">
+        <div class="card">
+            <h2>Spotify Bağlan</h2>
+            <button id="spotifyLoginBtn">Spotify ile Giriş Yap</button>
+        </div>
+        <div class="card">
+            <h2>Spotify Playlist Seç</h2>
+            <div id="playlistContainer" class="playlist-list">
+                <!-- Dinamik yüklenecek -->
+            </div>
+        </div>
+        <div class="card">
+            <h2>Senkronizasyon</h2>
+            <button id="syncBtn">Şarkıları Aktar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
